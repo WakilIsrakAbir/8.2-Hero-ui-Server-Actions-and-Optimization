@@ -1,0 +1,49 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Design Database Schema",
+      "description": "Create ER diagrams and define MongoDB collections for the new e-commerce platform.",
+      "status": "completed",
+      "priority": "high",
+      "dueDate": "2026-06-10",
+      "assignee": "John Doe"
+    },
+    {
+      "id": "2",
+      "title": "Implement Next.js Authentication",
+      "description": "Set up NextAuth with Google and GitHub providers for user login.",
+      "status": "in-progress",
+      "priority": "high",
+      "dueDate": "2026-06-20",
+      "assignee": "Alex Smith"
+    },
+    {
+      "id": "3",
+      "title": "Build Product Details Page",
+      "description": "Create the dynamic route [productId] and fetch data from the JSON server.",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2026-06-22",
+      "assignee": "Sarah Jenkins"
+    },
+    {
+      "id": "4",
+      "title": "Fix Navbar Responsiveness",
+      "description": "Resolve the hamburger menu issue on mobile devices using Tailwind CSS.",
+      "status": "in-progress",
+      "priority": "low",
+      "dueDate": "2026-06-19",
+      "assignee": "David Clark"
+    },
+    {
+      "id": "5",
+      "title": "Write Unit Tests for API",
+      "description": "Use Jest and Supertest to write unit tests for the backend user routes.",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "2026-06-25",
+      "assignee": "Emily Chen"
+    }
+  ]
+}
