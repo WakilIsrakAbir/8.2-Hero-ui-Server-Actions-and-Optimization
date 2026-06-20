@@ -5,7 +5,7 @@ import { Card, Link } from "@heroui/react";
 const TaskCard = ({ task }) => {
   const { title, description } = task;
   return (
-    <Card className="w-[400px]">
+    <Card className="">
       <CircleDollar
         aria-label="Dollar sign icon"
         className="text-primary size-6"
